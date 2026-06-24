@@ -1,0 +1,7 @@
+{
+  "name": "BengaluruEventFinder",
+  "description": "The ultimate guide to events, hackathons, and venues in Bangalore. Find registration links and locations instantly.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
